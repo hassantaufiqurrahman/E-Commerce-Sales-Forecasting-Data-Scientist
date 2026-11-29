@@ -1,0 +1,4 @@
+.venv/
+__pycache__/ 
+*.pyc
+data/sales_data_*_2019.csv
